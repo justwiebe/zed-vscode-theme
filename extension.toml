@@ -1,0 +1,10 @@
+id = "vscode-seti-icons"
+name = "VS Code Look"
+version = "0.1.0"
+schema_version = 1
+authors = ["Justin Wiebe"]
+description = "VS Code Dark 2026 theme, Seti file icons, and VS Code-style YAML keys"
+repository = "https://github.com/jesseweed/seti-ui"
+
+# languages/yaml: copy of Zed's YAML rules (keys as @property.yaml), registered under
+# its own name because Zed refuses to replace a built-in language; reuses the native yaml grammar.
